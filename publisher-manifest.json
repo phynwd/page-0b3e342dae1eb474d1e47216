@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "6879610467d5df86c8247447",
+  "owner": "phynwd",
+  "repo": "page-0b3e342dae1eb474d1e47216",
+  "title": "回声云(EchoCloud)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "0b3e342dae1eb474d1e47216",
+      "a": "回声云(EchoCloud)",
+      "b": "稳定全球clash加速器",
+      "entity": "回声云(EchoCloud)",
+      "brand": "回声云(EchoCloud)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "85f3a1e91554c62de372b79c5b29fca1c927c26fe7922c19a89f5e51ef5a03f6",
+      "content": {
+        "primary_entity": "回声云(EchoCloud)",
+        "keyword1": "回声云(EchoCloud)",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_DESCRIPTION": "，以 Clash 客户端配置订阅的方式接入回声云节点，覆盖基础流媒体、IPLC 专线与高带宽通道等不同线路。基础版每月 100GB 流量供 3 台设备使用，旗舰版每月 300GB 流量供 5 台设备使用，团队版每月 1000GB 流量供 20 台设备使用，按年付可节省约两个月费用。选择时先确认常用设备的数量与每月流量需求，再挑选对应套餐并在客户端导入订阅。",
+          "AI_HERO_SUBTITLE": "回声云套餐选择与订阅配置",
+          "AI_HERO_INTRO": "回声云提供基础版、旗舰版与团队版三档订阅，分别对应 3 台、5 台与 20 台设备同时在线，流量从每月 100GB 到 1000GB 逐步提升。三档均支持 Clash 等客户端导入订阅，旗舰版与团队版额外提供专线或高带宽节点。",
+          "AI_VISUAL_TITLE": "回声云订阅与节点选择",
+          "AI_HIGHLIGHT_1": "每月 100GB 至 1000GB 流量可选",
+          "AI_HIGHLIGHT_2": "按年付约为十个月价格",
+          "AI_HIGHLIGHT_3": "Clash 客户端导入订阅使用",
+          "AI_FEATURES_TITLE": "回声云核心特点",
+          "AI_FEATURES_INTRO": "从套餐数值、设备数量与客户端订阅方式三个角度了解回声云。",
+          "AI_FEATURE_TITLE_1": "套餐梯度清晰",
+          "AI_FEATURE_TEXT_1": "基础版 100GB、旗舰版 300GB、团队版 1000GB，按流量需求逐级选择。",
+          "AI_FEATURE_TITLE_2": "设备数量匹配",
+          "AI_FEATURE_TEXT_2": "3 台、5 台、20 台三档同时在线设备数，方便按家庭或个人使用场景挑选。",
+          "AI_FEATURE_TITLE_3": "订阅周期灵活",
+          "AI_FEATURE_TEXT_3": "月付与年付两种方式，年付基础版 ¥150、旗舰版 ¥350、团队版 ¥850。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLIENTS_INTRO": "电脑、手机与路由器可分别选用适合的客户端来导入回声云订阅。",
+          "AI_PLANS_TITLE": "回声云套餐对比",
+          "AI_PLANS_INTRO": "基础版适合轻度使用，旗舰版兼顾流量与专线优化，团队版面向多设备高流量需求。",
+          "AI_GUIDE_TITLE": "三步完成回声云订阅配置",
+          "AI_GUIDE_INTRO": "先确定套餐，再确认设备与客户端，最后按客户端文档导入订阅。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TEXT_1": "根据每月流量与同时在线设备数量，从基础版、旗舰版或团队版中挑选一档。",
+          "AI_STEP_TITLE_2": "确认适配要求",
+          "AI_STEP_TEXT_2": "查看常用设备是否支持所选客户端，并核对系统版本与网络环境。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "依照所选客户端的订阅导入文档，将回声云订阅地址填入并更新节点列表。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "回声云套餐就绪",
+          "AI_CLOSING_TEXT": "确认设备数量与流量需求后，选择合适套餐并完成客户端订阅配置。",
+          "AI_FAQ_ANSWER_1": "三档套餐主要差异在月流量、同时在线设备数和线路类型。基础版 100GB 流量、3 台设备；旗舰版 300GB 流量、5 台设备并带 IPLC 专线；团队版 1000GB 流量、20 台设备。",
+          "AI_FAQ_ANSWER_2": "常用客户端包括 Clash、Shadowrocket、v2rayN、Surge 和 Stash 等，按设备系统选择对应版本，再从订阅链接导入节点即可。不同客户端界面和导入方式存在差异，请参照对应客户端的配置文档操作。",
+          "AI_FAQ_ANSWER_3": "基础版支持 3 台设备同时在线，旗舰版支持 5 台，团队版支持 20 台。如果家里有手机、平板、电脑等多台设备，建议按实际同时使用的数量选择套餐。",
+          "AI_FAQ_ANSWER_4": "可以。三档套餐都提供按年付选项，基础版按年付 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年，适合长期稳定使用的用户，也能减少续费次数。",
+          "AI_FAQ_ANSWER_5": "旗舰版带有 IPLC 专线并针对游戏加速优化，适合对延迟比较敏感的场景；团队版提供 VIP 专属高带宽节点并支持企业定制路由，适合多人团队或对带宽要求更高的场景。",
+          "AI_FAQ_QUESTION_1": "基础版、旗舰版和团队版如何选择？",
+          "AI_FAQ_QUESTION_2": "回声云支持哪些客户端？",
+          "AI_FAQ_QUESTION_3": "同时在线设备数量如何计算？",
+          "AI_FAQ_QUESTION_4": "可以按年付费吗？",
+          "AI_FAQ_QUESTION_5": "旗舰版和团队版的线路有何不同？",
+          "AI_FAQ_TITLE": "套餐与订阅常见问答"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "6zt2nb.cn",
+    "host": "6zt2nb.cn"
+  },
+  "file_hashes": {
+    "index.html": "2ad84fbd0feb0de8d7ecd0beb54ba0241fcfd472b8d43a4fdb32e079ae39688f",
+    "sitemap.xml": "5ac76cdd19adf2957c3737cc0984ddaa8c8276a61f4cacf37df1f76695508277",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "832626733c3b2c109b9df33af58de88ad5ebea79ee8dc90b0d9714b779d9941a",
+    "robots.txt": "ec27aae447099155da25f68399de2ab1435f9b56d4cca313849a639ea31fece9",
+    "689c13289e44841c955439886a54c09d.txt": "452f8e8f88e8bab414bf2441f53ece8108c9581551ca3adf2960d855f419ca80"
+  },
+  "revision": "836ebaaee4ab2be79163b8ef92c9e55369b5b031cd7e32ea681b36c1121487f0"
+}
